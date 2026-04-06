@@ -141,23 +141,6 @@
 
 ---
 
-## Example Workflow
-
-```text
-Initial Access
-     ↓
-Run LinPEAS / LinEnum / LSE
-     ↓
-Identify misconfigurations (SUID, cron, permissions)
-     ↓
-Check kernel → Linux Exploit Suggester
-     ↓
-Validate exploit / misconfig
-     ↓
-Privilege Escalation (root)
-
-──────────────────────────────────────────────
-
 # 🌐 Web Application Testing Arsenal
 
 ## Recon & Discovery
