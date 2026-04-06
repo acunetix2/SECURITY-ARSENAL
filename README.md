@@ -1,6 +1,5 @@
-┌──────────────────────────────────────────────┐
-│              MY SECURITY ARSENAL │ H3X@
-└──────────────────────────────────────────────┘
+# MY SECURITY ARSENAL │ H3X@
+
 
 # 🛡️ OSINT Email & Network Arsenal
 
@@ -93,23 +92,6 @@
 - Estimate time/location from images  
 
 ---
-
-## Example Workflow
-
-```text
-Email → Epieos / Holehe / Have I Been Pwned
-        ↓
-Social → Sherlock / WhatsMyName
-        ↓
-Headers → MXToolbox
-        ↓
-Domain → theHarvester / Amass
-        ↓
-Infra → BGP HE / Shodan
-        ↓
-Analysis → Maltego / SpiderFoot
-
-──────────────────────────────────────────────
 
 # 🔓 Privilege Escalation Arsenal (Linux)
 
